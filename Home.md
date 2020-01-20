@@ -18,7 +18,7 @@ gameClient - which we created for this project. this package contains :
          4.GameServer - contail all the information we get from the server (about everything, for example all the 
          information about the fruits and robots).
          5.Graph_GUI - contain our gui implements, this class extends Thread.
-         6.KML_Logger - create the kml file.
+         6.KML_Logger - create the kml file, we used jars that we found on the internet.
          7.MyGameGUI - contain our gui implements, this class extends Thread.
          8.Player - contain all the information we get from the server (the jar file) about the robots (for example 
          location of the robot ,speed and more).
